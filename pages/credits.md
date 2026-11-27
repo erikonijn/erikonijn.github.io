@@ -17,6 +17,9 @@ an incomplete & selected list of the projects i've worked on...
 
 &nbsp;
 
+*MT.Heads - MR. NUMBER 2* ([**Single**](https://open.spotify.com/track/3xctqNpgtMnjm9TetEb1nx){:target="_blank"})  
+Nov 2026 / master
+
 *NO PHOTOS - Red Hot* ([**Single**](https://open.spotify.com/track/3biCLTLR5BAGWVBZkiMe96){:target="_blank"})  
 Sept 2026 / recording, writing, production, mix, master
 
